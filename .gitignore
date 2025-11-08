@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+.env
+venv/
+.vscode/
+# pwntools venv
+.venv/
+# binaries and build
+*.o
+*.out
+*.so
+# secrets
+*.key
+*.pem
+id_ed25519*
+# local debug files
+core
